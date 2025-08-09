@@ -1,0 +1,99 @@
+.footer-section {
+  display: flex;
+  max-width:100%;
+  width: 89rem;
+  height: 31rem;
+  justify-content: space-between;
+  background-color:#070707;
+  padding: 3rem 2rem;
+  margin: 1rem;
+  gap: 1rem;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+
+.cartrixt-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  margin-left: 1rem;
+}
+
+.sub-text {
+  font-size: 400;
+  font-size: 1rem;
+  line-height: 1.6;
+  color:#C4C4C4;
+  text-align: left;
+}
+
+.footer-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section li {
+  font-size: 0.95rem;
+  color: #C4C4C4;
+  margin-bottom: 0.5rem;
+}
+.social-media{
+    display: flex;
+    gap: 1rem;
+    margin-left: 3rem;
+    position: relative;
+    bottom: 15rem;
+}
+.copyright{
+    position: relative;
+    text-align: center;
+    bottom: 8rem;
+}
+.horizontal-line{
+    width: 75rem;
+    border:0.063rem ;
+    color: #C4C4C480;
+}
+@media (max-width: 480px) {
+  .footer-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .footer-section h3 {
+    margin-top: 1rem;
+  }
+
+  .social-media {
+    position: static;
+    margin: 1.5rem 0 0;
+    justify-content: center;
+  }
+
+  .horizontal-line {
+    width: 100%;
+  }
+
+  .copyright {
+    position: static;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+
+
+
+
+
+

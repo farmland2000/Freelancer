@@ -1,0 +1,137 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+:root{
+    --primary-color:#040F28
+    --secondary-color:#FFFFFF
+    --tertiary-color:#C4C4C480
+    --get-start:#FC3867
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Ubuntu", sans-serif;
+  background-color: #040f28;
+  color: #ffffff;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header styles */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 2rem;
+} 
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.navs {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+  padding: 2rem;
+  margin: 0;
+}
+
+.nav-link,
+.register-btn {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.register-btn:hover {
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+.register-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ffffff;
+  border-radius: 12rem;
+  /* background-color: transparent; */
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .navs {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .register-btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+  }
+}
+
+@media (min-width: 480px) {
+  body {
+    font-size: 1rem;
+  }
+
+  header {
+    padding: 2rem 3rem;
+  }
+
+  .navs {
+    gap: 3rem;
+  }
+
+  .logo {
+    font-size: 2.2rem;
+  }
+
+  .register-btn {
+    padding: 0.5rem 1.5rem;
+  }
+}
+@media (min-width: 1200px) {
+  body {
+    font-size: 1.1rem;
+  }
+
+  header {
+    padding: 5rem ;
+  }
+
+  .navs {
+    gap: 5rem;
+  }
+
+  .logo {
+    font-size: 2.5rem;
+  }
+
+  .register-btn {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+
+

@@ -1,0 +1,164 @@
+/* body {
+  font-family: 'Ubuntu', sans-serif;
+  margin: 0;
+  padding: 0;
+  
+} */
+
+.best-section {
+  padding: 6rem 2rem;
+  text-align: center;
+  color: #FFFFFF;
+  margin-right: 1rem;
+}
+.header-3 {
+ font-family:'ubuntu',sans-serif;
+ font-weight: 400;
+ font-size: 1rem;
+ color: #FFFFFF;
+ margin-bottom: 1rem;
+ margin-right: 50rem;
+}
+
+.benefit-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-style: bold;
+  font-family: 'Ubuntu',sans-serif;
+  text-align:left;
+  line-height: 1.75rem;
+  margin-bottom: 0.5rem;
+  margin-left: 5.2rem;
+}
+
+.customize-text {
+  font-size: 1rem;
+  font-family: 'Ubuntu',sans-serif;
+   letter-spacing: 0; 
+  line-height: 1.8rem;
+  font-weight: 400;
+  color:#FFFFFF;
+  margin-bottom: 8rem;
+  text-align:right;
+  margin-right: 1.3rem;
+} 
+
+
+.feature-wrapper {
+  display: flex;
+ 
+}
+
+.service-card {
+  padding: 2rem;
+  width: 100%;
+  /* max-width: 20rem; */
+  margin-bottom: 10rem;
+}
+
+.image-wrapper img {
+  width: 2rem;
+  height: 2rem;
+  float: left;
+  margin-left: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Text Inside Card */
+.card-title {
+  font-size: 1.25rem;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  margin-left: 2rem;
+  text-align:left;
+  
+}
+
+.card-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #FFFFFF;
+  text-align:left;
+  margin-left: 1rem;
+}
+
+.separator {
+  height:8rem;
+  border: 2px solid;
+  margin-top: 2rem;
+  
+}
+@media (max-width: 480px) {
+  .feature-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    width: 100%;
+    max-width: 90%;
+    margin-bottom: 2rem;
+    align-items: center;
+  }
+
+  .separator {
+    display: none;
+  }
+
+  .header-3,
+  .benefit-text,
+  .customize-text {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .image-wrapper img {
+    float: none;
+    display: block;
+    margin: 0 auto 1rem;
+    text-align: center;
+  }
+  .card-text{
+    text-align: center;
+  }
+  .card-title{
+    align-items: center;
+    margin: 0.3rem;
+  }
+}
+@media (max-width: 761px) {
+  .feature-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    width: 100%;
+    max-width: 90%;
+    margin-bottom: 2rem;
+  }
+
+  .separator {
+    display: none; 
+  }
+
+  .header-3,
+  .benefit-text,
+  .customize-text {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .image-wrapper img {
+    float: none;
+    display: block;
+    margin: 0 auto 1rem;
+  }
+  .card-text{
+    text-align: center;
+  }
+  .card-title{
+    text-align: center;
+  }
+}
+
