@@ -1,0 +1,60 @@
+.creative-text{
+    font-family: 'Ubuntu',sans-serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    text-align: center;
+}
+.electric-text{
+    font-family: 'Ubuntu',sans-serif;
+    font-size: 0.875rem;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.flower-container{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin: 1.7rem;
+}
+.img-flower,.img-flower1{
+    width: 25.75rem;
+    height: 15rem;
+    border-radius: 0.75rem;
+}
+@media (max-width:480px) {
+    .flower-container{
+        flex-direction: column;
+        margin:1rem;
+        padding: 1rem;
+    }
+    .electric-text{
+        font-size:1rem ;
+        margin: 0.6rem;
+        padding: 0.8rem;
+    }
+    .creative-text{
+        margin: 0.6rem;
+        padding: 0.8rem;
+
+    }
+}
+@media (max-width: 761px) {
+  .flower-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .creative-text,
+  .electric-text {
+    margin: 0.6rem;
+    padding: 0.8rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .electric-text {
+    font-size: 1rem;
+  }
+}
+
